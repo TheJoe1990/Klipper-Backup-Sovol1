@@ -1,0 +1,7 @@
+/* 2026-12-09: Change Spool list fits a phone screen */
+@media (max-width: 600px) {
+  .v-dialog tr:has(.text--filament) > td:nth-child(2) { min-width: 0 !important; width: 100%; }
+  .v-dialog tr:has(.text--filament) > td:nth-child(3),
+  .v-dialog tr:has(.text--filament) > td:nth-child(4) { display: none; }
+  .v-dialog tr:has(.text--filament) .v-list-item__title { white-space: normal; overflow-wrap: anywhere; }
+}
